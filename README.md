@@ -2,6 +2,12 @@
   <img src="assets/header.svg" alt="Pedro Bastos: ferramentas de dados e inteligência artificial" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedrobastos04/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:vspedrobastos@gmail.com"><b>vspedrobastos@gmail.com</b></a>
+</p>
+
 Desenvolvo projetos completos de dados e inteligência artificial, da ideia ao sistema funcionando: API, banco de dados, interface e testes.
 
 ## Projetos
