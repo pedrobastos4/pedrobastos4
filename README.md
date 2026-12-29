@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/capa.svg" alt="Pedro Bastos: dados e IA" width="100%">
+  <img src="assets/header.svg" alt="Pedro Bastos: ferramentas de dados e inteligência artificial" width="100%">
 </p>
 
-Oi, eu sou o Pedro 👋 Gosto de construir projetos inteiros, da ideia até rodar de verdade. Hoje, ferramentas de dados e IA.
+Desenvolvo projetos completos de dados e inteligência artificial, da ideia ao sistema funcionando: API, banco de dados, interface e testes.
 
 ## Projetos
 
@@ -15,7 +15,7 @@ Oi, eu sou o Pedro 👋 Gosto de construir projetos inteiros, da ideia até roda
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Streamlit</code> <code>scikit-learn</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/pedrobastos4/codesense"><img src="assets/codesense.png" alt="CodeSense mostrando a nota 86 para o repositório do Flask" width="100%"></a>
+<a href="https://github.com/pedrobastos4/codesense"><img src="assets/codesense-achados.png" alt="Lista de problemas que o CodeSense encontrou no repositório do Flask" width="100%"></a>
 <h3><a href="https://github.com/pedrobastos4/codesense">CodeSense</a></h3>
 <p>Lê um repositório inteiro, dá uma nota de 0 a 100 que dá para conferir e aponta, linha por linha, o que melhorar primeiro. Também desenha a arquitetura e responde perguntas sobre o código.</p>
 <p><code>Python</code> <code>FastAPI</code> <code>Celery</code> <code>React</code> <code>TypeScript</code></p>
@@ -23,7 +23,7 @@ Oi, eu sou o Pedro 👋 Gosto de construir projetos inteiros, da ideia até roda
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/pedrobastos4/orquestrador-de-agentes"><img src="assets/time-de-agentes.png" alt="Tela central do Time de agentes, com o orquestrador ligado aos outros agentes" width="100%"></a>
+<a href="https://github.com/pedrobastos4/orquestrador-de-agentes"><img src="assets/agentes-tarefas.png" alt="Quadro de tarefas do Time de agentes, com uma entrega esperando aprovação" width="100%"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/pedrobastos4/orquestrador-de-agentes">Time de agentes</a></h3>
@@ -35,25 +35,20 @@ Oi, eu sou o Pedro 👋 Gosto de construir projetos inteiros, da ideia até roda
 
 ## Tecnologias
 
-<p>
-  <img src="https://img.shields.io/badge/Python-14121f?style=for-the-badge&logo=python&logoColor=7dacee" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-14121f?style=for-the-badge&logo=typescript&logoColor=7dacee" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-14121f?style=for-the-badge&logo=javascript&logoColor=f0c94a" alt="JavaScript">
-  <img src="https://img.shields.io/badge/FastAPI-14121f?style=for-the-badge&logo=fastapi&logoColor=3ecfb2" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-14121f?style=for-the-badge&logo=postgresql&logoColor=7dacee" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/scikit--learn-14121f?style=for-the-badge&logo=scikitlearn&logoColor=f7a35c" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Streamlit-14121f?style=for-the-badge&logo=streamlit&logoColor=ff6b6b" alt="Streamlit">
-  <img src="https://img.shields.io/badge/React-14121f?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
-  <img src="https://img.shields.io/badge/Docker-14121f?style=for-the-badge&logo=docker&logoColor=7dacee" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-14121f?style=for-the-badge&logo=githubactions&logoColor=7dacee" alt="GitHub Actions">
-</p>
+| Área | Ferramentas |
+| :-- | :-- |
+| **Linguagens** | Python, TypeScript, JavaScript |
+| **Back-end** | FastAPI, PostgreSQL, Redis, Celery |
+| **Dados e IA** | scikit-learn, Streamlit |
+| **Front-end** | React, Tailwind CSS |
+| **Infraestrutura e testes** | Docker, GitHub Actions, pytest, Playwright |
 
 <details>
 <summary>In English</summary>
 
 <br>
 
-Hi, I'm Pedro. I like building whole projects, from the idea to something that really runs.
+I build complete data and AI projects, from the idea to a working system: API, database, interface and tests.
 
 - **[DataSentry](https://github.com/pedrobastos4/datasentry)** monitors machine learning models in production: data drift, prediction drift and performance degradation, with evidence behind every alert.
 - **[CodeSense](https://github.com/pedrobastos4/codesense)** scores the health of a codebase from 0 to 100 and shows, line by line, what to improve first.
