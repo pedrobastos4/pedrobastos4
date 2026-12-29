@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pedrobastos04/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyLjIgMi4yIDAgMSAxIDAgNC40QTIuMiAyLjIgMCAwIDEgNSAzek05LjUwMCA5aDMuODAwdjEuNzAwYy42LTEgMS45MDAtMiAzLjkwMC0yIDQgMCA0LjgwMCAyLjYwMCA0LjgwMCA2VjIxaC00di01LjYwMGMwLTEuNDAwIDAtMy4xMDAtMS45MDAtMy4xMDBzLTIuMjAwIDEuNTAwLTIuMjAwIDNWMjFoLTQuNDAweiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
-  <a href="mailto:vspedrobastos@gmail.com"><img src="https://img.shields.io/badge/E--mail-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vspedrobastos@gmail.com"><img src="https://img.shields.io/badge/E--mail-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <br><code>vspedrobastos@gmail.com</code>
 </p>
 
 Desenvolvo projetos completos de dados e inteligência artificial, da ideia ao sistema funcionando: API, banco de dados, interface e testes.
