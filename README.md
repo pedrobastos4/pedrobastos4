@@ -43,15 +43,64 @@ Desenvolvo projetos completos de dados e inteligência artificial, da ideia ao s
 </tr>
 </table>
 
-## Tecnologias
+## Stack
 
-| Área | Ferramentas |
-| :-- | :-- |
-| **Linguagens** | <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python"></a> <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"></a> <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-21262d?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"></a> |
-| **Back-end** | <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-21262d?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"></a> <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-21262d?style=for-the-badge&logo=postgresql&logoColor=699ECA" alt="PostgreSQL"></a> <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-21262d?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis"></a> <a href="https://docs.celeryq.dev/"><img src="https://img.shields.io/badge/Celery-21262d?style=for-the-badge&logo=celery&logoColor=A9CC54" alt="Celery"></a> |
-| **Dados e IA** | <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-21262d?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"></a> <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-21262d?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"></a> |
-| **Front-end** | <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-21262d?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></a> <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind%20CSS-21262d?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"></a> |
-| **Infraestrutura e testes** | <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-21262d?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-21262d?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"></a> <a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/pytest-21262d?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="pytest"></a> <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-21262d?style=for-the-badge&logo=vitest&logoColor=FCC72B" alt="Vitest"></a> |
+### Linguagens e front-end
+
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS"></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
+  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"></a>
+</p>
+
+### Back-end
+
+<p>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+  <a href="https://www.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"></a>
+  <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-D82C20?style=flat-square&logo=redis&logoColor=white" alt="Redis"></a>
+  <a href="https://docs.celeryq.dev/"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"></a>
+</p>
+
+### Dados e machine learning
+
+<p>
+  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"></a>
+  <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"></a>
+  <a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"></a>
+</p>
+
+### IA e agentes
+
+<p>
+  <a href="https://platform.claude.com/docs/"><img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"></a>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"></a>
+  <a href="https://github.com/pedrobastos4/orquestrador-de-agentes"><img src="https://img.shields.io/badge/Agentes%20de%20IA-4C2A9C?style=flat-square" alt="Agentes de IA"></a>
+</p>
+
+### Infraestrutura
+
+<p>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+### Testes e qualidade
+
+<p>
+  <a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"></a>
+  <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"></a>
+  <a href="https://playwright.dev/"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright"></a>
+  <a href="https://docs.astral.sh/ruff/"><img src="https://img.shields.io/badge/Ruff-261230?style=flat-square&logo=ruff&logoColor=D7FF64" alt="Ruff"></a>
+</p>
 
 <details>
 <summary>In English</summary>
